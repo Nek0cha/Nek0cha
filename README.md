@@ -8,8 +8,6 @@
 
 <p align="center">
   好きな絵文字は <a href="https://infinity-melting.ny4n.net/">🫠</a> です
-  /
-  Favorite Emoji: <a href="https://infinity-melting.ny4n.net/">🫠</a>
 </p>
 
 <p align="center">
@@ -23,19 +21,12 @@
 
 - 🌐 My profile: [Ny4n.net](https://ny4n.net/)
 - 🌐 My second profile: [Eina.dev](https://eina.dev/)
-- 🔭 Currently working on: **Minecraft Modding**
-- 🌱 Currently learning: **Python, TypeScript, LLM**
+- 🔭 Currently working on: **Making a Minecraft launcher**
+- 🌱 Currently learning: **LLM, Network**
 - 🎮 Currently playing: **Minecraft, Gacha Games**
 - 💬 Ask me about: **LLM, Minecraft Modding**
 - ⚡ Fun fact: [**Infinity Melting 🫠**](https://infinity-melting.ny4n.net/)
 - 📫 How to reach me: [contact@ny4n.net](mailto:contact@ny4n.net)
-
----
-
-## Skills
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 ---
 
