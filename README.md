@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/ZfVQnXR78t"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://x.com/zz223_"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white"></a>
+  <a href="https://discord.gg/ZfVQnXR78t"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://x.com/zz223_"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X"></a>
 </p>
 
 ---
@@ -30,11 +30,7 @@
 
 ---
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=Nek0cha&size=compact&hide=issues%2Cstars%2Cweek%2Cavg%2Ctrend%2Cgrade%2Cfollowers)
-
-![Top Languages](https://ghstats.dev/api/langs?username=Nek0cha&max_langs=6)
-
-![](https://komarev.com/ghpvc/?username=Nek0cha&style=for-the-badge&color=5b697f)
+![プロフィールの閲覧数](https://komarev.com/ghpvc/?username=Nek0cha&style=for-the-badge&color=5b697f)
 <p align="center">
-  <sub><a href="https://infinity-melting.ny4n.net/">🫠</sub>
+  <sub><a href="https://infinity-melting.ny4n.net/">🫠</a></sub>
 </p>
