@@ -1,36 +1,36 @@
-<h1 align="center">
-  Hi 👋 I'm Neko
-</h1>
-
 <p align="center">
-  Also known as <b>Eina / 瑛奈</b>
+  <a href="https://ny4n.net/"><img src="assets/header.svg" width="100%" alt="よんぬ（4n.） クリエイターもどき。"></a>
 </p>
 
 <p align="center">
-  好きな絵文字は <a href="https://infinity-melting.ny4n.net/">🫠</a> です
+  4n. / よんぬです。<br>
+  プログラミングを好きでやってたり、マイクラとかもします。<br>
+  最近はマイクラMOD制作とかにはまっています。<br>
+  好きな絵文字は <a href="https://infinity-melting.ny4n.net/">🫠</a> です。
+</p>
+
+<br>
+
+<p align="center">
+  <img src="assets/title-works.svg" height="52" alt="Works">
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/ZfVQnXR78t"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://x.com/ny4n_n4"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X"></a>
+  <a href="https://github.com/Nek0cha/Nexora-Launcher"><img src="assets/card-nexora.svg" width="410" alt="Nexora Launcher：Minecraft の軽量ランチャー"></a>
+  <a href="https://github.com/Nek0cha/versatile-design"><img src="assets/card-versatile-design.svg" width="410" alt="versatile-design：AI っぽくないデザインを作らせるプラグイン"></a>
+  <a href="https://github.com/Nek0cha/MC-Schema-MCP"><img src="assets/card-mc-schema-mcp.svg" width="410" alt="MC-Schema-MCP：AI に Minecraft の建築を設計させる MCP サーバー"></a>
+  <a href="https://github.com/Nek0cha/declaudish-jp"><img src="assets/card-declaudish-jp.svg" width="410" alt="declaudish-jp：Claude の日本語を自然にするプラグイン"></a>
 </p>
 
----
+<br>
 
-## About
-
-- 🌐 My profile: [Ny4n.net](https://ny4n.net/)
-- 🌐 My second profile: [Eina.dev](https://eina.dev/)
-- 🔭 Currently working on: **Making a Minecraft launcher**
-- 🌱 Currently learning: **LLM, Network**
-- 🎮 Currently playing: **Minecraft, Gacha Games**
-- 💬 Ask me about: **LLM, Minecraft Modding**
-- ⚡ Fun fact: [**Infinity Melting 🫠**](https://infinity-melting.ny4n.net/)
-- 📫 How to reach me: [contact@ny4n.net](mailto:contact@ny4n.net)
-
----
-
-![プロフィールの閲覧数](https://komarev.com/ghpvc/?username=Nek0cha&style=for-the-badge&color=5b697f)
 <p align="center">
-  <sub><a href="https://infinity-melting.ny4n.net/">🫠</a></sub>
+  <img src="assets/title-links.svg" height="52" alt="Links">
+</p>
+
+<p align="center">
+  <a href="https://ny4n.net/"><img src="assets/link-ny4n.svg" height="40" alt="ny4n.net"></a>
+  <a href="https://discord.gg/ZfVQnXR78t"><img src="assets/link-discord.svg" height="40" alt="Discord"></a>
+  <a href="https://x.com/ny4n_n4"><img src="assets/link-x.svg" height="40" alt="X"></a>
+  <a href="mailto:contact@ny4n.net"><img src="assets/link-mail.svg" height="40" alt="メール"></a>
 </p>
